@@ -15,9 +15,12 @@
 	},
 	"dependencies": {
 		"@kobalte/core": "^0.13.11",
+		"@mediapipe/tasks-vision": "0.10.22-rc.20250304",
 		"@unocss/reset": "^66.5.0",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
+		"delaunator": "^5.0.1",
+		"gl-matrix": "^3.4.4",
 		"solid-js": "^1.9.9",
 		"tailwind-merge": "^3.3.1"
 	},
@@ -25,6 +28,7 @@
 		"@antfu/eslint-config": "^5.2.2",
 		"@catppuccin/palette": "^1.7.1",
 		"@iconify-json/ph": "^1.2.2",
+		"@types/delaunator": "^5.0.3",
 		"@unocss/eslint-plugin": "^66.5.0",
 		"eslint": "^9.34.0",
 		"eslint-plugin-solid": "^0.14.5",
