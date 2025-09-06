@@ -1,0 +1,13 @@
+{
+	"$schema": "https://shadcn-solid.com/schema.json",
+	"uno": {
+		"config": "uno.config.ts",
+		"color": "slate",
+		"prefix": "",
+		"css": { "path": "", "variable": false }
+	},
+	"alias": {
+		"component": "@/components",
+		"cn": "@/libs/cn"
+	}
+}
